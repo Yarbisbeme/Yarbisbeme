@@ -48,11 +48,13 @@
 
 ---
 
-## 💼 Experiencia y Formación
+## 💼 Experiencia
 
-- 👨‍💻 **Analista QA Jr.**
-- 👨‍💻 **HelpDesk** (Experiencia profesional activa)
-- 📚 **Estudiante de Desarrollo de Software** — Instituto Tecnológico de Las Américas (ITLA)
+- 👨‍💻 **Desarrollador Web**
+- 👨‍💻 **QA automation**
+- 👨‍💻 **Analista QA Jr**
+- 👨‍💻 **Soporte Técnico**
+- 👨‍💻 **HelpDesk**
 
 ---
 
